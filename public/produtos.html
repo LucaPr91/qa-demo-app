@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos - QA Demo App</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="/login" class="logo">QA Demo</a>
+      <nav>
+        <a href="/login">Login</a>
+        <a href="/cadastro">Cadastro</a>
+        <a href="/produtos" class="active">Produtos</a>
+        <a href="/tarefas">Tarefas</a>
+        <a href="/usuarios">Usuários</a>
+        <a href="/carrinho">🛒 Carrinho <span id="contador-carrinho" class="cart-badge">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <div class="card wide">
+      <h2>🛍️ Nossos Produtos</h2>
+      
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-icon">🖱️</div>
+          <div class="product-name">Mouse Gamer</div>
+          <div class="product-price">R$ 149,90</div>
+          <button onclick="adicionarCarrinho('Mouse Gamer', 149.90)">Adicionar ao carrinho</button>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-icon">⌨️</div>
+          <div class="product-name">Teclado Mecânico</div>
+          <div class="product-price">R$ 299,90</div>
+          <button onclick="adicionarCarrinho('Teclado Mecânico', 299.90)">Adicionar ao carrinho</button>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-icon">🎧</div>
+          <div class="product-name">Headset Pro</div>
+          <div class="product-price">R$ 249,90</div>
+          <button onclick="adicionarCarrinho('Headset Pro', 249.90)">Adicionar ao carrinho</button>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-icon">🖥️</div>
+          <div class="product-name">Monitor 27"</div>
+          <div class="product-price">R$ 1.499,90</div>
+          <button onclick="adicionarCarrinho('Monitor 27&quot;', 1499.90)">Adicionar ao carrinho</button>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-icon">🎮</div>
+          <div class="product-name">Gamepad Wireless</div>
+          <div class="product-price">R$ 199,90</div>
+          <button onclick="adicionarCarrinho('Gamepad Wireless', 199.90)">Adicionar ao carrinho</button>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-icon">💺</div>
+          <div class="product-name">Cadeira Gamer</div>
+          <div class="product-price">R$ 899,90</div>
+          <button onclick="adicionarCarrinho('Cadeira Gamer', 899.90)">Adicionar ao carrinho</button>
+        </div>
+      </div>
+      
+      <p id="mensagem" class="message"></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 QA Demo App - Aplicação para Testes</p>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

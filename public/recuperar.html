@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recuperar Senha - QA Demo App</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="/login" class="logo">QA Demo</a>
+      <nav>
+        <a href="/login">Login</a>
+        <a href="/cadastro">Cadastro</a>
+        <a href="/produtos">Produtos</a>
+        <a href="/tarefas">Tarefas</a>
+        <a href="/usuarios">Usuários</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <div class="card">
+      <h2>🔑 Recuperar Senha</h2>
+      
+      <p style="text-align: center; color: var(--text-secondary); margin-bottom: 1.5rem;">
+        Digite seu e-mail para receber um link de recuperação
+      </p>
+      
+      <div class="form-group">
+        <label for="email-recuperacao">E-mail</label>
+        <input id="email-recuperacao" type="email" placeholder="Digite seu e-mail cadastrado" />
+      </div>
+      
+      <button onclick="recuperarSenha()">Recuperar</button>
+      
+      <p id="mensagem" class="message"></p>
+      
+      <a href="/login" class="link-secondary">← Voltar para o login</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 QA Demo App - Aplicação para Testes</p>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
