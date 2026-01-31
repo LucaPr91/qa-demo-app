@@ -22,7 +22,7 @@ Esta é uma aplicação web simples desenvolvida para servir como ambiente de te
 
 ```bash
 # Clone o repositório
-git clone <url-do-repositorio>
+git clone https://github.com/LucaPr91/qa-demo-app.git
 
 # Entre na pasta do projeto
 cd qa-demo-app
